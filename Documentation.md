@@ -18,7 +18,8 @@ Some good links
   - nothing for normal sized commit
   - `major`for big commit
   - `minor`for small commit
- - **ISSUENR** as `#NR`
+ - **Issuenr** as `#NR`
+ - `FIXED` if issue is fixed
  - **Description** in short message
    - if needed (e.g. major commit) description of sub-tasks in description
 

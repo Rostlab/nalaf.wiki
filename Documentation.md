@@ -13,13 +13,14 @@ Some good links
 * [The Hitchhiker’s Guide to Python!](http://docs.python-guide.org/en/latest/) - teaches pythonic way of writing good code (easy, structured, efficient code)
 
 ## Commit Messages
- - **Importance of Commit** (e.g. small or big commit) e.g. "(NR)" with lower number being more important or lower number being more important or "@importance" or "!!!" vs "!!" vs "!" or "big" vs "small"
- - **Related Issue Task** preferable with Issue Number e.g. "#NR"
-   - **Topic** Related
-   - Small **short name**
-     - **label** by "@label" (e.g. @bug)
-     - label could be related person "@carstenu...."
- - **Description** in Main description of commit mesage
+ - scheme: `#ISSUENR minor/major FIXED short descriptive message`
+ - **Importance of Commit** `major` for big commit and `minor` for small
+  - nothing for normal sized commit
+  - `major`for big commit
+  - `minor`for small commit
+ - **ISSUENR** as `#NR`
+ - **Description** in short message
+   - if needed (e.g. major commit) description of sub-tasks in description
 
 ## `ann.json` File format
 

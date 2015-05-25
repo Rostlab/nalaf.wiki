@@ -13,7 +13,10 @@ Some good links
 * [The Hitchhiker’s Guide to Python!](http://docs.python-guide.org/en/latest/) - teaches pythonic way of writing good code (easy, structured, efficient code)
 
 ## Commit Messages
- - scheme: `#ISSUENR minor/major FIXED short descriptive message`
+Scheme:
+
+> `#NR minor/major FIXED short descriptive message`
+
  - **Importance of Commit** `major` for big commit and `minor` for small
   - nothing for normal sized commit
   - `major`for big commit

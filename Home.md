@@ -11,3 +11,10 @@ Introductory talk:
 
 ## Resources
 * https://mutalyzer.nl/description-extractor
+
+## Dev Stack
+
+* We use Python 3 because:
+  * it will be more supported in the future
+  * default use for UTF8/Unicode
+  * Difficulty in writing software that works both for python 2 & 3

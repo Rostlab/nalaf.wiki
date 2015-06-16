@@ -3,6 +3,8 @@ Welcome to the carsten-bthesis wiki!
 Introductory talk:
 [Online presentation Thesis](http://1drv.ms/1KhYwKe)
 
+![Pipeline diagram](https://www.lucidchart.com/publicSegments/view/558052b8-fcf0-4e3b-a6b4-05990a008f2c/image.png)
+
 ## Datasets
 
 * IDP4 (so far using alex's annotations; ideallz combining)

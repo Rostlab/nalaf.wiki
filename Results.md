@@ -10,4 +10,4 @@
   follows rules that standard mention is everything that has no natural language parts/phrases included (e.g. of, on, at, deletion of)
 
 -----
-[Link to defintions](https://github.com/carstenuhlig/thesis-alex-carsten/blob/master/notes/definitions.md#definitions-of-natural-language-mutation-mentions)
+[Link to definitions](https://github.com/carstenuhlig/thesis-alex-carsten/blob/master/notes/definitions.md#definitions-of-natural-language-mutation-mentions)

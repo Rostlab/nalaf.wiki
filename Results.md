@@ -1,6 +1,6 @@
 ### NL definitions
 
-![imgur file](http://imgur.com/9y94KhW)
+![ifile](http://i.imgur.com/9y94KhW.png)
 
 **Definitions:**
 * tmVarRegex: RegEx.NL file exclusive method

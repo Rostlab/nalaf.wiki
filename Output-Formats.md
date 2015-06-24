@@ -2,7 +2,7 @@
 anndoc is a standoff format for document annotations consisting of two files:
 
 * **plain.html**: it's the content part of the format. It's written in [polyglot markup](http://www.w3.org/TR/html-polyglot/) (XML-compatible HTML5). There are no special semantics other that every text element (paragraph, header, ...) has an unique id. These ids are used as a reference by the annotations file. `TODO explain id-generation`
-    * [sample file](plain.html ~ sample file)
+    * [sample file](plain.html ~ sample file) `TODO include sample files`
     * [sample file 2](plain.html ~ sample file 2)
 * [**ann.json**](ann.json)
     * [sample file 1](ann.json ~ sample file 1)

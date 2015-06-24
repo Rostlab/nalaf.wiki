@@ -13,6 +13,7 @@ The papers here are mostly sorted in terms of their relevance / interestingness.
 * [Natural Language Processing (Almost) from Scratch](http://ronan.collobert.com/pub/matos/2011_nlp_jmlr.pdf)
 * [Revisiting Embedding Features for Simple Semi-supervised Learning](http://emnlp2014.org/papers/pdf/EMNLP2014012.pdf)
 * [Incorporating Linguistic Knowledge for Learning Distributed Word Representations](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4395361/pdf/pone.0118437.pdf)
+* [Word representations: A simple and general method for semi-supervised learning](http://www.aclweb.org/anthology/P10-1040)
 * [Incorporating domain knowledge in chemical and biomedical named entity recognition with word representations](http://www.biomedcentral.com/content/pdf/1758-2946-7-S1-S9.pdf)
 * [Embedding Semantic Relations into Word Representations](http://arxiv.org/pdf/1505.00161.pdf)
 

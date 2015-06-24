@@ -26,7 +26,7 @@ Abstracts | 222
 -----
 [Link to definitions](https://github.com/carstenuhlig/thesis-alex-carsten/blob/master/notes/definitions.md#definitions-of-natural-language-mutation-mentions)
 
-TmVar Corpus
+tmVar Corpus
 =============
 Date: Now?
 

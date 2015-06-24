@@ -26,22 +26,23 @@ Abstracts | 222
 -----
 [Link to definitions](https://github.com/carstenuhlig/thesis-alex-carsten/blob/master/notes/definitions.md#definitions-of-natural-language-mutation-mentions)
 
-tmVar Corpus
-=============
+
+Future Corpora
+==============
+
+### tmVar Corpus
 Date: Now?
 
 Lorem Ipsum
 
->
-Nala Corpus Baseline
-=====================
+### Nala Corpus Baseline
+
 * Start with IDP4 Corpus
 * Used NL mentions to reduce amount
 * just sentences that contain nl mentions and a second one that just contains the nl mentions itself
 
->
-Nala Corpus Final (Octobre ...)
-=======================
+### Nala Corpus Final (Octobre ...)
+
 * Start with IDP4 Corpus
 * Extended with semi-supervised Learning + Bootstrapping
   * Param 1

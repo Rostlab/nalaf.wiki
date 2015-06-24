@@ -3,7 +3,7 @@ IDP4
 Supervisor: Juan-Miguel Cejuela;
 Participants: Aleksandard Bojechvski, 2, 3, 4
 
-Corpus was created using keyword filters in through pubmed. And tagtog.net was used.
+Corpus was created using keyword filters in pubmed. And tagtog.net was used.
 ### Statistics
 
 #### General Statistics

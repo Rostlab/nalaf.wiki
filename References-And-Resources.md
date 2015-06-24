@@ -20,6 +20,7 @@ The papers here are mostly sorted in terms of their relevance / interestingness.
 ### Mixed List
 * [Tech talks from NAACL 2013.](http://techtalks.tv/events/312/573/) Check out their Deep Learning for NLP (without Magic) - Part 1 and 2 video tutorials. Possibly the same talk but an updated 2014, version can be found [here.](http://techtalks.tv/talks/deep-learning-for-nlp-without-magic/61426/)
 * [GNormPlus: An Integrative Approach for Tagging Genes, Gene Families, and Protein Domains](http://www.hindawi.com/journals/bmri/aa/918710/)
+* [SETH](http://rockt.github.io/SETH/) Another mutation mention recognizer tool
 
 ## Python
 Some good links

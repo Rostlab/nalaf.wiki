@@ -32,8 +32,8 @@ Use **git-flow** with master, developer and feature branches.
 ## Resources
 * https://mutalyzer.nl/description-extractor
 
-## Installation and unit tests test
-Testing procedure for nala package. Installation and testing in a clean anaconda environment
+## Clean (empty) environment test
+Testing procedure for nala package. Installation and unit test testing in a clean anaconda environment.
 ```
 conda create --no-default-packages -n cleanenv python setuptools
 activate cleanenv

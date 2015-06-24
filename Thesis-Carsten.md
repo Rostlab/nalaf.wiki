@@ -1,7 +1,7 @@
 ## Semi-supervised learning of natural language mutation mentions
 Bachelor thesis about named entity recognition for natural language mentions of mutation names in the biomedical domain.
 
-## Abstract
+### Abstract
 Research and development in the biomedical domain is constantly growing. Millions of documents have been already published on various platforms including PubMed. But do people use the curated literature efficiently?
 Looking at just a few papers that describe a particular protein can limit the understanding of occurring protein mutations. Through automating the process of identifying relevant protein mutations, research can be increased significantly.
 

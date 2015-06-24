@@ -4,14 +4,27 @@ Supervisor: Juan-Miguel Cejuela;
 Participants: Aleksandard Bojechvski, 2, 3, 4
 
 Corpus was created using keyword filters in through pubmed. And tagtog.net was used.
+### Statistics
 
-
-### Stats
+#### General Statistics
 Property | Statistic
 ---------|---------
 Nr of documents | 163 
 Full | 2
 Abstracts | 222
+
+#### Natural Language specific Statistics
+![ifile](http://i.imgur.com/9y94KhW.png)
+
+**Definitions:**
+* tmVarRegex: RegEx.NL file exclusive method
+* tmVarComplete: full pipeline using web-service on abstracts
+* Inclusive: Inclusive method just using minimum space and minimum letter attribute to filter with letter as parameter
+* Carsten: Custom made exclusive method, that uses RegEx.NL partly and custom regexs'
+  follows rules that standard mention is everything that has no natural language parts/phrases included (e.g. of, on, at, deletion of)
+
+-----
+[Link to definitions](https://github.com/carstenuhlig/thesis-alex-carsten/blob/master/notes/definitions.md#definitions-of-natural-language-mutation-mentions)
 
 TmVar Corpus
 =============
@@ -34,3 +47,6 @@ Nala Corpus Final (Octobre ...)
   * Param 1
   * Param 2
 * Final
+
+
+`TODO seperate pages for corpora, or not?`

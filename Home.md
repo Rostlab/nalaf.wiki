@@ -1,4 +1,4 @@
-Welcome to the carsten-bthesis wiki!
+Welcome to the Wiki of the amazing **Nala** pipeline.
 
 Introductory talk:
 [Online presentation Thesis](http://1drv.ms/1KhYwKe)

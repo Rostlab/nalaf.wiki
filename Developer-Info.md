@@ -14,3 +14,20 @@ Scheme:
 
 ## Branches
 Use **git-flow** with master, developer and feature branches.
+
+## Dev Stack
+
+* We use Python 3 because:
+  * it will be more supported in the future
+  * default use for UTF8/Unicode
+  * Difficulty in writing software that works both for python 2 & 3
+
+## Data structure / Database
+
+* We store in a text file a list of the PMIDs that were analyzed to get sentences for annotation (with a high probablity of including mutation mentions)
+* We store in ann.jsons files `who` annotated what (either `ml:` or `user` (manual)), and `confidence`. When an automatic annotation had to be manually reviewed, the list of `who` will be `ml:..., user:...`
+
+(As for for how to filter annotations by confidence, we either do it ourselves or use possible tagtog feature)
+
+## Resources
+* https://mutalyzer.nl/description-extractor

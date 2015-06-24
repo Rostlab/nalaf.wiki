@@ -13,6 +13,6 @@ Editable version of the online diagram can be found [here.](https://www.lucidcha
 
 ## Datasets
 
-* IDP4 (so far using alex's annotations; ideallz combining)
+* IDP4 (so far using alex's annotations; ideally combining)
 * tmVar
 * TODO remember, 10 full text

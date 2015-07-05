@@ -1,8 +1,6 @@
 Welcome to the Wiki of the amazing **Nala** pipeline.
 
-You can have a quick pick on why Nala was created in the first place. --> 2 theses' project in order to build up [tagtog.net](tagtog.net)
-
-> `TODO necessary to not show this here? --> advertisment?`
+You can have a quick peek on why Nala was created in the first place. --> 2 theses' project in order to build up [tagtog.net](tagtog.net)
 
 **Introductory talk**:  
 [Online presentation Thesis](http://1drv.ms/1KhYwKe)

@@ -1,6 +1,6 @@
 The purpose of this part of the wiki is to explain the reasoning behind certain design decisions taken during the development of NALA.
 
-# tmVar Labeling scheme
+### tmVar Labeling scheme
 
 The tmVar tool in their [paper](http://bioinformatics.oxfordjournals.org/content/early/2013/04/04/bioinformatics.btt156.full.pdf) describe a labeling scheme consisting of 11 labels. These labels are more granular than the standard BIO (begin, inside, outside) scheme, or even BIEO scheme and according to their findings perform better. Therefore we decided to replicate their labeling scheme in NALA.
 

@@ -1,7 +1,8 @@
 IDP4
 ====
-Supervisor: Juan-Miguel Cejuela;
-Participants: Aleksandard Bojechvski, 2, 3, 4
+Examiner: Professor Burkhard Rost, Ph.D.  
+Supervisor: Juan-Miguel Cejuela  
+Participants: Aleksandard Bojechvski, Rustem Bekmukhametov, Sanjeev Karn, Shpend Mahmuti
 
 Corpus was created using keyword filters in pubmed. And tagtog.net was used.
 ### Statistics

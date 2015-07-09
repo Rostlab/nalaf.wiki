@@ -1,5 +1,5 @@
 ## anndoc
-[Explanation](https://github.com/jmcejuela/tagtog-doc/wiki)
+[Ann.Json and .html format description on jmcejuela/tagtog-doc](https://github.com/jmcejuela/tagtog-doc/wiki)
 
 #### entity types for ann.json
 ```

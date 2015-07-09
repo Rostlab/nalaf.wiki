@@ -4,15 +4,13 @@ Examiner: Professor Burkhard Rost, Ph.D.
 Supervisor: Juan-Miguel Cejuela  
 Participants: Aleksandard Bojechvski, Rustem Bekmukhametov, Sanjeev Karn, Shpend Mahmuti
 
+The result of our work is a gold standard corpus that, comparing to related corpora, additionally contains annotation of natural language mentions of mutations and relations of entities. The quality of the corpus is reflected by the high inter-annotator agreement.
+
 Corpus was created using keyword filters in pubmed. And tagtog.net was used.
 ### Statistics
 
-#### General Statistics
-Property | Statistic
----------|---------
-Nr of documents | 163 
-Full | 2
-Abstracts | 222
+Nr of documents : 163 
+
 
 #### Natural Language specific Statistics
 ![ifile](http://i.imgur.com/9y94KhW.png)
@@ -30,25 +28,8 @@ Abstracts | 222
 
 Future Corpora
 ==============
-
+#TODO
 ### tmVar Corpus
 Date: Now?
 
 Lorem Ipsum
-
-### Nala Corpus Baseline
-
-* Start with IDP4 Corpus
-* Used NL mentions to reduce amount
-* just sentences that contain nl mentions and a second one that just contains the nl mentions itself
-
-### Nala Corpus Final (Octobre ...)
-
-* Start with IDP4 Corpus
-* Extended with semi-supervised Learning + Bootstrapping
-  * Param 1
-  * Param 2
-* Final
-
-
-`TODO seperate pages for corpora, or not?`

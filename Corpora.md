@@ -4,10 +4,10 @@ Corpora are saved in [`resources/corpora`](https://github.com/carstenuhlig/thesi
 
 A List of available corpora:
 
-Corpus name | Original Paper | publication year | Nr of Documents | Notes | Source
+Corpus name | Original Paper | Publication Year | Nr Of Documents | Notes | Source
 ----------- | -------------- | --------------- | -------- | ----- | ------
-IDP4 | [on rostlab](https://rostlab.org/gitlab/juanmi/idp4) | 2014 | 163 | Our **own** project; initial project | [Will be publicly available soon on tagtog.net](https://www.tagtog.net/-corpora)
-tmVar | Wei C-H, Harris BR, Kao H-Y, Lu Z (2013) | 2013 | `TODO nr documents tmvar` | state of the art method based on this corpus; searching for standard mutations | [Current package, which is not the one mentioned in the paper](http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/tmTools/download/tmVar/tmVarCorpus.zip)
+IDP4 | [on rostlab](https://rostlab.org/gitlab/juanmi/idp4) | 2014 | 163 Full + Abstracts | Our **own** project; initial project | [Will be publicly available soon on tagtog.net](https://www.tagtog.net/-corpora)
+tmVar | Wei C-H, Harris BR, Kao H-Y, Lu Z (2013) | 2013 | 500 Abstracts | state of the art method based on this corpus; searching for standard mutations | [Current package, which is not the one mentioned in the paper](http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/tmTools/download/tmVar/tmVarCorpus.zip)
 Verspoor | `TODO Verspoor` | | | |
 SETH | `TODO SETH`| | | |
 MutationFinder | `TODO MutationFinder`| | | |
@@ -24,14 +24,10 @@ The result of our work is a gold standard corpus that, comparing to related corp
 
 Corpus was created using keyword filters in pubmed. And tagtog.net was used.
 
-[IDP4 Corpus on Github.com](https://github.com/carstenuhlig/thesis-alex-carsten/tree/develop/resources/corpora/idp4)
+[Corpus on Github.com](https://github.com/carstenuhlig/thesis-alex-carsten/tree/develop/resources/corpora/idp4)
 
 ### Statistics
 
-Nr of documents : 163 
-
-
-#### Natural Language specific Statistics
 ![ifile](http://i.imgur.com/9y94KhW.png)
 
 **Definitions:**
@@ -40,6 +36,42 @@ Nr of documents : 163
 * Inclusive: Inclusive method just using minimum space and minimum letter attribute to filter with letter as parameter
 * Carsten: Custom made exclusive method, that uses RegEx.NL partly and custom regexs'
   follows rules that standard mention is everything that has no natural language parts/phrases included (e.g. of, on, at, deletion of)
+
+tmVar
+=====
+Participants: Chih-Hsuan Wei, Bethany R. Harris, Hung-Yu Kao and Zhiyong Lu
+
+### Abstract
+Motivation: Text-mining mutation information from the literature becomes
+a critical part of the bioinformatics approach for the analysis
+and interpretation of sequence variations in complex diseases in the
+post-genomic era. It has also been used for assisting the creation of
+disease-related mutation databases. Most of existing approaches
+are rule-based and focus on limited types of sequence variations,
+such as protein point mutations. Thus, extending their extraction
+scope requires significant manual efforts in examining new instances
+and developing corresponding rules. As such, new automatic
+approaches are greatly needed for extracting different kinds of mutations
+with high accuracy.
+Results: Here, we report tmVar, a text-mining approach based on
+conditional random field (CRF) for extracting a wide range of sequence
+variants described at protein, DNA and RNA levels according to a
+standard nomenclature developed by the Human Genome Variation
+Society. By doing so, we cover several important types of mutations
+that were not considered in past studies. Using a novel CRF label
+model and feature set, our method achieves higher performance
+than a state-of-the-art method on both our corpus (91.4 versus
+78.1% in F-measure) and their own gold standard (93.9 versus
+89.4% in F-measure). These results suggest that tmVar is a high-performance
+method for mutation extraction from biomedical literature.
+Availability: tmVar software and its corpus of 500 manually curated
+abstracts are available for download at http://www.ncbi.nlm.nih.gov/
+CBBresearch/Lu/pub/tmVar
+
+Corpus was created using keyword filters in pubmed. And tagtog.net was used.
+
+[Corpus on Github.com](https://github.com/carstenuhlig/thesis-alex-carsten/tree/develop/resources/corpora/tmvar)
+
 
 -----
 [Link to definitions](https://github.com/carstenuhlig/thesis-alex-carsten/blob/master/notes/definitions.md#definitions-of-natural-language-mutation-mentions)

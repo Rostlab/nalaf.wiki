@@ -12,7 +12,14 @@ Verspoor | `TODO Verspoor` | | | |
 SETH | `TODO SETH`| | | |
 MutationFinder | `TODO MutationFinder`| | | |
 
-`TODO link each entry of table to current page right section via #header`
+```TODO make looking nicer:
+- each section should be equally structured:
+1. participants
+2. link to corpus on github as link and include relative path in as `resources/corpora/corpus`
+3. short description or abstract of original paper
+4. general stats e.g. amount of documents
+5. nl definitions stats
+```
 
 IDP4
 ====
@@ -24,7 +31,7 @@ The result of our work is a gold standard corpus that, comparing to related corp
 
 Corpus was created using keyword filters in pubmed. And tagtog.net was used.
 
-[Corpus on Github.com](https://github.com/carstenuhlig/thesis-alex-carsten/tree/develop/resources/corpora/idp4)
+[Corpus on Github.com `resources/corpora/idp4`](https://github.com/carstenuhlig/thesis-alex-carsten/tree/develop/resources/corpora/idp4)
 
 ### Statistics
 

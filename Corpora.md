@@ -12,7 +12,8 @@ Verspoor | `TODO Verspoor` | | | |
 SETH | `TODO SETH`| | | |
 MutationFinder | `TODO MutationFinder`| | | |
 
-```TODO make looking nicer:
+```
+TODO make looking nicer:
 - each section should be equally structured:
 1. participants
 2. link to corpus on github as link and include relative path in as `resources/corpora/corpus`

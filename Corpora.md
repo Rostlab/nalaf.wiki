@@ -7,6 +7,10 @@ Participants: Aleksandard Bojechvski, Rustem Bekmukhametov, Sanjeev Karn, Shpend
 The result of our work is a gold standard corpus that, comparing to related corpora, additionally contains annotation of natural language mentions of mutations and relations of entities. The quality of the corpus is reflected by the high inter-annotator agreement.
 
 Corpus was created using keyword filters in pubmed. And tagtog.net was used.
+
+[IDP4 Corpus](https://github.com/carstenuhlig/thesis-alex-carsten/tree/develop/resources/corpora/idp4)
+
+
 ### Statistics
 
 Nr of documents : 163 

@@ -4,13 +4,13 @@ Corpora are saved in [`resources/corpora`](https://github.com/carstenuhlig/thesi
 
 A List of available corpora:
 
-Corpus name | Original Paper | Nr of Documents | Notes | Source
------------ | -------------- | --------------- | ----- | ------
-IDP4 | [on rostlab](https://rostlab.org/gitlab/juanmi/idp4) | 163 | Our **own** project; initial project | [Will be publicly available soon on tagtog.net](https://www.tagtog.net/-corpora)
-tmVar | Wei C-H, Harris BR, Kao H-Y, Lu Z (2013) | `TODO nr documents tmvar` | state of the art method based on this corpus; searching for standard mutations | [Current package, which is not the one mentioned in the paper](http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/tmTools/download/tmVar/tmVarCorpus.zip)
-Verspoor | `TODO Verspoor` | | |
-SETH | `TODO SETH`| | |
-MutationFinder | `TODO MutationFinder`| | |
+Corpus name | Original Paper | publication year | Nr of Documents | Notes | Source
+----------- | -------------- | --------------- | -------- | ----- | ------
+IDP4 | [on rostlab](https://rostlab.org/gitlab/juanmi/idp4) | 2014 | 163 | Our **own** project; initial project | [Will be publicly available soon on tagtog.net](https://www.tagtog.net/-corpora)
+tmVar | Wei C-H, Harris BR, Kao H-Y, Lu Z (2013) | 2013 | `TODO nr documents tmvar` | state of the art method based on this corpus; searching for standard mutations | [Current package, which is not the one mentioned in the paper](http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/tmTools/download/tmVar/tmVarCorpus.zip)
+Verspoor | `TODO Verspoor` | | | |
+SETH | `TODO SETH`| | | |
+MutationFinder | `TODO MutationFinder`| | | |
 
 `TODO link each entry of table to current page right section via #header`
 

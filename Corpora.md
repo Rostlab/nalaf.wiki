@@ -1,3 +1,19 @@
+General Information
+-------------------
+Corpora are saved in [`resources/corpora`](https://github.com/carstenuhlig/thesis-alex-carsten/tree/develop/resources/corpora)
+
+A List of available corpora:
+
+Corpus name | Original Paper | Nr of Documents | Notes | Source
+----------- | -------------- | --------------- | ----- | ------
+IDP4 | [on rostlab](https://rostlab.org/gitlab/juanmi/idp4) | 163 | Our **own** project; initial project | [Will be publicly available soon on tagtog.net](https://www.tagtog.net/-corpora)
+tmVar | Wei C-H, Harris BR, Kao H-Y, Lu Z (2013) | `TODO nr documents tmvar` | state of the art method based on this corpus; searching for standard mutations | [Current package, which is not the one mentioned in the paper](http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/tmTools/download/tmVar/tmVarCorpus.zip)
+Verspoor | `TODO Verspoor` | | |
+SETH | `TODO SETH`| | |
+MutationFinder | `TODO MutationFinder`| | |
+
+`TODO link each entry of table to current page right section via #header`
+
 IDP4
 ====
 Examiner: Professor Burkhard Rost, Ph.D.  
@@ -8,8 +24,7 @@ The result of our work is a gold standard corpus that, comparing to related corp
 
 Corpus was created using keyword filters in pubmed. And tagtog.net was used.
 
-[IDP4 Corpus](https://github.com/carstenuhlig/thesis-alex-carsten/tree/develop/resources/corpora/idp4)
-
+[IDP4 Corpus on Github.com](https://github.com/carstenuhlig/thesis-alex-carsten/tree/develop/resources/corpora/idp4)
 
 ### Statistics
 
@@ -29,11 +44,3 @@ Nr of documents : 163
 -----
 [Link to definitions](https://github.com/carstenuhlig/thesis-alex-carsten/blob/master/notes/definitions.md#definitions-of-natural-language-mutation-mentions)
 
-
-Future Corpora
-==============
-#TODO
-### tmVar Corpus
-Date: Now?
-
-Lorem Ipsum

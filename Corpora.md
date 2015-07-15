@@ -8,9 +8,9 @@ Corpus name | Paper | Public. Year | NR Of Documents | Notes | Source
 ----------- | ----- | --------------- | -------- | ----- | ------
 IDP4 | [on rostlab](https://rostlab.org/gitlab/juanmi/idp4) | 2014 | 163 Full + Abstracts | Our **own** project; initial project | [Will be publicly available soon on tagtog.net](https://www.tagtog.net/-corpora)
 tmVar | Wei C-H, Harris BR, Kao H-Y, Lu Z (2013) | 2013 | 500 Abstracts | state of the art method based on this corpus; searching for standard mutations | [Current package, which is not the one mentioned in the paper](http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/tmTools/download/tmVar/tmVarCorpus.zip)
-Verspoor | `TODO` | | | |
+MutationFinder | `TODO` | | | |
 SETH | Thomas, P., Rocktäschel, T., Mayer, Y., and Leser, U. (2014) | 2014 | 630 abstracts | aims at standard mutation mentions| [github](https://github.com/rockt/SETH/tree/master/resources/SETH-corpus)
-MutationFinder | `TODO MutationFinder`| | | |
+Verspoor | [Annotating the biomedical literature for the human variome](http://database.oxfordjournals.org/content/2013/bat019.full) | 2013 | 10 Full | Only full text | [tar.gz](http://www.opennicta.com.au/__data/assets/file/0005/37904/variome_annotation_corpus.tar.gz)
 
 ```
 TODO make looking nicer:
@@ -112,6 +112,32 @@ SETH is a software that performs named entity recognition (NER) of single nucleo
 ![Imgur NL vs Total](http://i.imgur.com/Tp9Tvd4.png)
 
 > Note: Abstract vs Full graph could not be created, since there were no full documents. Min length parameter of the inclusive method at 27 letters sets the border for difference in tmVar regex recognized nl mention and inclusive method. --> no intersection of found mentions between tmvar regex and inclusive_28++
+
+**Definitions:**
+* tmVarRegex: RegEx.NL file exclusive method
+* tmVarComplete: full pipeline using web-service on abstracts
+* Inclusive: Inclusive method just using minimum space and minimum letter attribute to filter with letter as parameter
+* Carsten: Custom made exclusive method, that uses RegEx.NL partly and custom regexs'
+  follows rules that standard mention is everything that has no natural language parts/phrases included (e.g. of, on, at, deletion of)
+
+Verspoor
+====
+Karin Verspoor, Antonio Jimeno Yepes, Lawrence Cavedon, Tara McIntosh, Asha Herten-Crabb, Zoë Thomas, John-Paul Plazzer (2013).
+
+**Human Variome Project (HVP)**
+
+[Corpus on Github.com `resources/corpora/verspoor`](https://github.com/carstenuhlig/thesis-alex-carsten/tree/develop/resources/corpora/verspoor)
+
+### Description
+
+Source: [opennicta.com.au](http://www.opennicta.com.au/home/health/variome)
+
+A corpus of 10 full text publications, known as the Variome Corpus or alternatively the Human Variome Project (HVP) Corpus
+
+### Statistics
+
+![Imgur NL vs Total](http://i.imgur.com/RJ0HB9s.png)
+![Imgur Abstract vs Full](http://i.imgur.com/Ikazrpn.png)
 
 **Definitions:**
 * tmVarRegex: RegEx.NL file exclusive method

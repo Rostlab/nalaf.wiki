@@ -4,12 +4,12 @@ Corpora are saved in [`resources/corpora`](https://github.com/carstenuhlig/thesi
 
 A List of available corpora:
 
-Corpus name | Original Paper | Publication Year | Nr Of Documents | Notes | Source
------------ | -------------- | --------------- | -------- | ----- | ------
+Corpus name | Paper | Public. Year | NR Of Documents | Notes | Source
+----------- | ----- | --------------- | -------- | ----- | ------
 IDP4 | [on rostlab](https://rostlab.org/gitlab/juanmi/idp4) | 2014 | 163 Full + Abstracts | Our **own** project; initial project | [Will be publicly available soon on tagtog.net](https://www.tagtog.net/-corpora)
 tmVar | Wei C-H, Harris BR, Kao H-Y, Lu Z (2013) | 2013 | 500 Abstracts | state of the art method based on this corpus; searching for standard mutations | [Current package, which is not the one mentioned in the paper](http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/tmTools/download/tmVar/tmVarCorpus.zip)
-Verspoor | `TODO Verspoor` | | | |
-SETH | `TODO SETH`| | | |
+Verspoor | `TODO` | | | |
+SETH | Thomas, P., Rocktäschel, T., Mayer, Y., and Leser, U. (2014) | 2014 | 630 abstracts | aims at standard mutation mentions| [github](https://github.com/rockt/SETH/tree/master/resources/SETH-corpus)
 MutationFinder | `TODO MutationFinder`| | | |
 
 ```
@@ -64,6 +64,7 @@ scope requires significant manual efforts in examining new instances
 and developing corresponding rules. As such, new automatic
 approaches are greatly needed for extracting different kinds of mutations
 with high accuracy.
+
 Results: Here, we report tmVar, a text-mining approach based on
 conditional random field (CRF) for extracting a wide range of sequence
 variants described at protein, DNA and RNA levels according to a
@@ -78,6 +79,19 @@ method for mutation extraction from biomedical literature.
 Availability: tmVar software and its corpus of 500 manually curated
 abstracts are available for download at http://www.ncbi.nlm.nih.gov/
 CBBresearch/Lu/pub/tmVar
+
+### Statistics
+
+![Imgur NL vs Total](http://i.imgur.com/UvezSFw.png)
+
+> Note: Abstract vs Full graph could not be created, since there were no full documents. Min length parameter of the inclusive method at 28 letters sets the border for difference in tmVar regex recognized nl mention and inclusive method. --> no intersection of found mentions between tmvar regex and 29++
+
+**Definitions:**
+* tmVarRegex: RegEx.NL file exclusive method
+* tmVarComplete: full pipeline using web-service on abstracts
+* Inclusive: Inclusive method just using minimum space and minimum letter attribute to filter with letter as parameter
+* Carsten: Custom made exclusive method, that uses RegEx.NL partly and custom regexs'
+  follows rules that standard mention is everything that has no natural language parts/phrases included (e.g. of, on, at, deletion of)
 
 SETH
 ====

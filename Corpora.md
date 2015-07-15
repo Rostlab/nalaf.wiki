@@ -36,7 +36,8 @@ Corpus was created using keyword filters in pubmed. And tagtog.net was used.
 
 ### Statistics
 
-![ifile](http://i.imgur.com/9y94KhW.png)
+![Imgur NL vs Total](http://i.imgur.com/HaY0sJH.png)
+![Imgur Abstract vs Full](http://i.imgur.com/HBzmoZ3.png)
 
 **Definitions:**
 * tmVarRegex: RegEx.NL file exclusive method

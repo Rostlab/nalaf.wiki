@@ -48,7 +48,9 @@ Corpus was created using keyword filters in pubmed. And tagtog.net was used.
 
 tmVar
 =====
-Participants: Chih-Hsuan Wei, Bethany R. Harris, Hung-Yu Kao and Zhiyong Lu
+Chih-Hsuan Wei, Bethany R. Harris, Hung-Yu Kao and Zhiyong Lu
+
+[Corpus on Github.com `resources/corpora/tmvar`](https://github.com/carstenuhlig/thesis-alex-carsten/tree/develop/resources/corpora/tmvar)
 
 ### Abstract
 Motivation: Text-mining mutation information from the literature becomes
@@ -77,10 +79,32 @@ Availability: tmVar software and its corpus of 500 manually curated
 abstracts are available for download at http://www.ncbi.nlm.nih.gov/
 CBBresearch/Lu/pub/tmVar
 
-Corpus was created using keyword filters in pubmed. And tagtog.net was used.
+SETH
+====
+Thomas, P., Rocktäschel, T., Mayer, Y., and Leser, U. (2014). 
 
-[Corpus on Github.com](https://github.com/carstenuhlig/thesis-alex-carsten/tree/develop/resources/corpora/tmvar)
+**SETH: SNP Extraction Tool for Human Variations.**
 
+[Corpus on Github.com `resources/corpora/seth`](https://github.com/carstenuhlig/thesis-alex-carsten/tree/develop/resources/corpora/seth)
+
+### Description
+
+Source: [rockt/SETH](https://rockt.github.io/SETH/)
+
+SETH is a software that performs named entity recognition (NER) of single nucleotide polymorphisms (SNPs) and copy number variations (CNVs) from natural language texts. It uses a combination of other tools to improve the method.
+
+### Statistics
+
+![Imgur NL vs Total](http://i.imgur.com/Tp9Tvd4.png)
+
+> Note: Abstract vs Full graph could not be created, since there were no full documents. Min length parameter of the inclusive method at 27 letters sets the border for difference in tmVar regex recognized nl mention and inclusive method. --> no intersection of found mentions between tmvar regex and inclusive_28++
+
+**Definitions:**
+* tmVarRegex: RegEx.NL file exclusive method
+* tmVarComplete: full pipeline using web-service on abstracts
+* Inclusive: Inclusive method just using minimum space and minimum letter attribute to filter with letter as parameter
+* Carsten: Custom made exclusive method, that uses RegEx.NL partly and custom regexs'
+  follows rules that standard mention is everything that has no natural language parts/phrases included (e.g. of, on, at, deletion of)
 
 -----
 [Link to definitions](https://github.com/carstenuhlig/thesis-alex-carsten/blob/master/notes/definitions.md#definitions-of-natural-language-mutation-mentions)

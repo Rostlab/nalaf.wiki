@@ -8,7 +8,7 @@ Corpus name | Paper | Public. Year | NR Of Documents | Notes | Source
 ----------- | ----- | --------------- | -------- | ----- | ------
 IDP4 | [on rostlab](https://rostlab.org/gitlab/juanmi/idp4) | 2014 | 163 Full + Abstracts | Our **own** project; initial project | [Will be publicly available soon on tagtog.net](https://www.tagtog.net/-corpora)
 tmVar | Wei C-H, Harris BR, Kao H-Y, Lu Z (2013) | 2013 | 500 Abstracts | state of the art method based on this corpus; searching for standard mutations | [Current package, which is not the one mentioned in the paper](http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/tmTools/download/tmVar/tmVarCorpus.zip)
-MutationFinder | `TODO` | | | |
+MutationFinder | MutationFinder: A high-performance system for extracting point mutation mentions from text | 2007 | 813 Abstracts | annotations not available for our own validation | [tar.gz](http://mutationfinder.sourceforge.net/JBCB07_supp_material.tar.gz)
 SETH | Thomas, P., Rocktäschel, T., Mayer, Y., and Leser, U. (2014) | 2014 | 630 abstracts | aims at standard mutation mentions| [github](https://github.com/rockt/SETH/tree/master/resources/SETH-corpus)
 Verspoor | [Annotating the biomedical literature for the human variome](http://database.oxfordjournals.org/content/2013/bat019.full) | 2013 | 10 Full | Only full text | [tar.gz](http://www.opennicta.com.au/__data/assets/file/0005/37904/variome_annotation_corpus.tar.gz)
 
@@ -145,6 +145,16 @@ A corpus of 10 full text publications, known as the Variome Corpus or alternativ
 * Inclusive: Inclusive method just using minimum space and minimum letter attribute to filter with letter as parameter
 * Carsten: Custom made exclusive method, that uses RegEx.NL partly and custom regexs'
   follows rules that standard mention is everything that has no natural language parts/phrases included (e.g. of, on, at, deletion of)
+
+MutationFinder
+====
+J. Gregory Caporaso, William A. Baumgartner Jr., David A. Randolph, K. Bretonnel Cohen, and Lawrence Hunter; Bioinformatics, 2007
+
+**MutationFinder: A high-performance system for extracting point mutation mentions from text**
+
+A gold standard corpus for mutation extraction systems consisting of 1515 human-annotated mutation mentions in 813 MEDLINE abstracts.
+
+[Corpus on Github.com `resources/corpora/mutationfinder`](https://github.com/carstenuhlig/thesis-alex-carsten/tree/develop/resources/corpora/mutationfinder)
 
 -----
 [Link to definitions](https://github.com/carstenuhlig/thesis-alex-carsten/blob/master/notes/definitions.md#definitions-of-natural-language-mutation-mentions)

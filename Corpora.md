@@ -198,6 +198,18 @@ A gold standard corpus for mutation extraction systems consisting of 1515 human-
 
 [Corpus on Github.com `resources/corpora/mutationfinder`](https://github.com/carstenuhlig/thesis-alex-carsten/tree/develop/resources/corpora/mutationfinder)
 
+### Statistics
+
+|Property | Stat |
+|-------|-------|
+|Full documents| 0 |
+|Abstract documents| 588 |
+|Full doc tokens| 0 |
+|Abstract doc tokens| 953841 |
+|All tokens| 953841 |
+|Average tokens per abstract| 1622.18 |
+|Hypothetical abstract nr| 588.00 |
+
 -----
 [Link to definitions](https://github.com/carstenuhlig/thesis-alex-carsten/blob/master/notes/definitions.md#definitions-of-natural-language-mutation-mentions)
 

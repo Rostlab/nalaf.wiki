@@ -38,6 +38,16 @@ Corpus was created using keyword filters in pubmed. And tagtog.net was used.
 
 ### Statistics
 
+|Property | Stat |
+|-------|-------|
+|Full documents| 78 |
+|Abstract documents| 163 |
+|Full doc tokens| 299042 |
+|Abstract doc tokens| 39056 |
+|All tokens| 338098 |
+|Average tokens per abstract| 239.61 |
+|Hypothetical abstract nr| 1411.05 |
+
 ![Imgur NL vs Total](http://i.imgur.com/HaY0sJH.png)
 ![Imgur Abstract vs Full](http://i.imgur.com/HBzmoZ3.png)
 
@@ -84,6 +94,16 @@ CBBresearch/Lu/pub/tmVar
 
 ### Statistics
 
+|Property | Stat |
+|-------|-------|
+|Full documents| 0 |
+|Abstract documents| 500 |
+|Full doc tokens| 0 |
+|Abstract doc tokens| 118753 |
+|All tokens| 118753 |
+|Average tokens per abstract| 237.51 |
+|Hypothetical abstract nr| 500.00 |
+
 ![Imgur NL vs Total](http://i.imgur.com/UvezSFw.png)
 
 > Note: Abstract vs Full graph could not be created, since there were no full documents. Min length parameter of the inclusive method at 28 letters sets the border for difference in tmVar regex recognized nl mention and inclusive method. --> no intersection of found mentions between tmvar regex and 29++
@@ -111,6 +131,16 @@ SETH is a software that performs named entity recognition (NER) of single nucleo
 
 ### Statistics
 
+|Property | Stat |
+|-------|-------|
+|Full documents| 0 |
+|Abstract documents| 630 |
+|Full doc tokens| 0 |
+|Abstract doc tokens| 110562 |
+|All tokens| 110562 |
+|Average tokens per abstract| 175.50 |
+|Hypothetical abstract nr| 630.00 |
+
 ![Imgur NL vs Total](http://i.imgur.com/Tp9Tvd4.png)
 
 > Note: Abstract vs Full graph could not be created, since there were no full documents. Min length parameter of the inclusive method at 27 letters sets the border for difference in tmVar regex recognized nl mention and inclusive method. --> no intersection of found mentions between tmvar regex and inclusive_28++
@@ -137,6 +167,16 @@ Source: [opennicta.com.au](http://www.opennicta.com.au/home/health/variome)
 A corpus of 10 full text publications, known as the Variome Corpus or alternatively the Human Variome Project (HVP) Corpus
 
 ### Statistics
+
+|Property | Stat |
+|-------|-------|
+|Full documents| 10 |
+|Abstract documents| 10 |
+|Full doc tokens| 38384 |
+|Abstract doc tokens| 2856 |
+|All tokens| 41240 |
+|Average tokens per abstract| 285.60 |
+|Hypothetical abstract nr| 144.40 |
 
 ![Imgur NL vs Total](http://i.imgur.com/RJ0HB9s.png)
 ![Imgur Abstract vs Full](http://i.imgur.com/Ikazrpn.png)

@@ -7,7 +7,7 @@ The second analysis focused on finding the percentage of mutation mentions in na
 * the number of NL mentions
 * the number of NL mentions that do not exist as a standard mention within the same text
 
-With those 3 number we calucated some interesting statistics which can be found in detail [here.](https://onedrive.live.com/view.aspx?resid=858C9DCB1EB1AA7!2895&app=Excel&authkey=!AE1xLyNZCjAaBjs). From the analysis we deemed important the following statistics:
+With those 3 numbers we calucated some interesting statistics which can be found in detail [here.](https://onedrive.live.com/view.aspx?resid=858C9DCB1EB1AA7!2895&app=Excel&authkey=!AE1xLyNZCjAaBjs) From the analysis we deemed important the following statistics:
 * Between **32%** and **45%** (depending on corpus) of documents contain at least one mention that is a NL mention and is not translated into a standard mention within the same text
 * Between **5%** and **12%** (depending on corpus) of total mentions are NL mentions that are not translated into a standard mention within the same text.
 

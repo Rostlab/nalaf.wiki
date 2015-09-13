@@ -89,3 +89,32 @@ algorithm for iteration n
 			* train on 1..k-1
 			* test on k
 		* save performance (average of k x k runs)
+
+select documents for iteration N:
+-------------------------
+	1. run UniProtDocumentSelector
+		* input: given query (by default human swiss prot proteins)
+		* output: pubmed ids of docs that are likely to contain mutations
+	
+	2. run a serius of online Filters only on pubmeid
+		input: list of pubmed_ids
+		output: smaller list of pubmed_ids
+		
+		Instances:
+			FilterByAlreadySeen
+				* filter out all pubmed_ids used in iterations 1..N-1
+		
+	2. run FromOnlinePubmedReader:
+		* input: pubmed ids from step 1)
+		* download the abstracts for each article
+		* output: Dataset object
+		
+	3. run a series of ofline Filters one after the other 
+		input: Dataset object
+		output: Dataset object with less documents in it 
+		
+		KeywordsFilter:
+			* only keeps articles that have a given set of keywords in their title and or abstracts
+		Natural Language filter
+		
+	return Dataset object

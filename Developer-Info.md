@@ -118,3 +118,5 @@ select documents for iteration N:
 		Natural Language filter
 		
 	return Dataset object
+
+> [diagram that explains the brainstorming section](https://www.lucidchart.com/publicSegments/view/3cd31144-3ed8-4775-b267-53db5719f5b0)

@@ -17,3 +17,16 @@ Furthermore, when considering abstracts vs. full text the diffrence in terms of 
 that big, however in terms of the second statistic we have:
 * Around **8%** for full texts
 * Between **14%** and **19%** for abstracts 
+
+#### Filtering of PubMED Papers Through DocSelector
+##### Using High Recall Regex On Raw Text
+
+> based on Version Commit: carstenuhlig/thesis-alex-carsten/developer/9e5e326c460ae7e24649214471cefa9df9a213ac
+
+Results are saved in: [Results in shuffled file](https://github.com/carstenuhlig/thesis-alex-carsten/blob/develop/results/results_definers_shuffle.txt)
+
+* Verification
+  * Manual
+    * by Carsten = ~70-80 % NL mentions of found Annotations
+    * by Aleksandar = TODO
+  * Automatic Evaluation by using IDP4 corpus

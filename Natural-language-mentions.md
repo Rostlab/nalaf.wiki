@@ -29,4 +29,5 @@ Results are saved in: [Results in shuffled file](https://github.com/carstenuhlig
   * Manual
     * by Carsten = ~70-80 % NL mentions of found Annotations
     * by Aleksandar = TODO
-  * Automatic Evaluation by using IDP4 corpus
+  * Automatic Evaluation by using IDP4 corpus ~ 20 %
+  * Note: evualation for tmVar and idp4 went for overlapping annotation. could be also in same sentence but not seen.

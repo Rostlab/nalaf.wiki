@@ -46,7 +46,7 @@ conda env remove --name cleanenv
 ``` 
 
 ## Bootstrapping Module
-> [diagram that explains the brainstorming section](https://www.lucidchart.com/publicSegments/view/3cd31144-3ed8-4775-b267-53db5719f5b0)
+> [Diagram that explains the bootstrapping module](https://www.lucidchart.com/publicSegments/view/3cd31144-3ed8-4775-b267-53db5719f5b0)
 
 ### Folder Structure
 ```

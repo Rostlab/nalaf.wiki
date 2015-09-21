@@ -45,9 +45,8 @@ deactivate
 conda env remove --name cleanenv
 ``` 
 
-## brainstorming
-bootstrapping module folder
----------------------------
+## Bootstrapping Module
+### Folder Structure
 ```
 root
 	iteration_0
@@ -64,8 +63,7 @@ root
 	stats.xls
 ```
 
-algorithm for iteration n
--------------------------
+### Algorithm for Iteration N
 * base = read in base' of iteration 0
 	for i in 1..(n-1):
 		rev = read in reviewed of iteration i
@@ -91,8 +89,10 @@ algorithm for iteration n
 			* test on k
 		* save performance (average of k x k runs)
 
-select documents for iteration N:
--------------------------
+### DocSelector - Selecting new viable documents
+#### Algorithm DocSelector for Iteration N
+Document selection with DocSelector to add new unknown documents
+
 	1. run UniProtDocumentSelector
 		* input: given query (by default human swiss prot proteins)
 		* output: pubmed ids of docs that are likely to contain mutations
@@ -119,6 +119,14 @@ select documents for iteration N:
 		Natural Language filter
 		
 	return Dataset object
+
+#### Structure
+`# TODO diagram`
+
+1. Generation of PMIDs through some initial fetching of ids (in our case: UniProtDocumentSelector)
+2. **Online Filters** (running on list of pubmedids) - need connection to internet, thus named "Online" Filters
+3. Convert PMIDs to Documents by downloading each of them through the FromOnlinePubmedReader
+4. **Offline Filters** (running on list of Documents) - need no connection but Text, thus named "Offline" Filters
 
 ### High Recall Regex Document Filter
 This DocumentFilter uses predictions from both Nala and tmVar in order to find new unknown and natural language mutation mentions using a customised set of regexs. The following diagram, shows the data-flow from filtered documents:

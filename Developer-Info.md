@@ -46,6 +46,8 @@ conda env remove --name cleanenv
 ``` 
 
 ## Bootstrapping Module
+> [diagram that explains the brainstorming section](https://www.lucidchart.com/publicSegments/view/3cd31144-3ed8-4775-b267-53db5719f5b0)
+
 ### Folder Structure
 ```
 root
@@ -132,5 +134,3 @@ Document selection with DocSelector to add new unknown documents
 This DocumentFilter uses predictions from both Nala and tmVar in order to find new unknown and natural language mutation mentions using a customised set of regexs. The following diagram, shows the data-flow from filtered documents:
 
 ![High Recall Regex DocumentFilter - Diagram](http://i.imgur.com/NfHioLJ.png)
-
-> [diagram that explains the brainstorming section](https://www.lucidchart.com/publicSegments/view/3cd31144-3ed8-4775-b267-53db5719f5b0)

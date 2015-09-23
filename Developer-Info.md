@@ -48,6 +48,8 @@ conda env remove --name cleanenv
 ## Bootstrapping Module
 > [Diagram that explains the bootstrapping module](https://www.lucidchart.com/publicSegments/view/3cd31144-3ed8-4775-b267-53db5719f5b0)
 
+![Diagram bootstrapping module](http://i.imgur.com/NSVSZEY.png)
+
 ### Folder Structure
 ```
 root

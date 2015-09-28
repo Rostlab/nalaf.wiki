@@ -12,4 +12,5 @@
   2. check with hgvs package or similar
   - if not working then more general (just code with dot, etc.)
 - does found dictionary has second dictionary in proximity? instead of bigram direct make it close maximum 5 tokens away
+- use nltk in some way @fuzzy
 

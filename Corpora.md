@@ -21,6 +21,17 @@ TODO make looking nicer:
 4. general stats e.g. amount of documents
 5. nl definitions stats
 ```
+
+|Name, Year | Docs | Abs | Full | Tokens | HypAbs|
+|:----|----:|----:|---:|---:|---:|
+|IDP4, 2015 | 163 | 85 | 78 | 338098 | 1411.05 |
+|tmVar, 2013 | 500 | 500 | 0 | 118753 | 500 |
+|Verspoor, 2012 | 10 | 0 | 10 | 38384 | 144.4 |
+|MutationFinder, 2007 | 588 | 588 | 0 | 953841 | 588 |
+|SETH, 2014 | 630 | 630 | 0 | 110562 | 630|
+
+Table of used corpora in the framework of the project. "Docs" stands for Number of documents, "Abs" for number of abstracts only, "Full" for number of full-text documents, "Tokens" for the total amount of tokens by using the **NLTKTokenizer** and "HypAbs" represents the hypothetical amount of abstracts.
+
 Corpora
 -------
 

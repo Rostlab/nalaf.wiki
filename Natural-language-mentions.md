@@ -1,3 +1,34 @@
+# Introduction
+
+Biomedical research has shifted from single genes and proteins to the study of systems including many genes and proteins on multiple levels. Current trends in pharmacological research are showing explicate increase of multifactor aetiopathology of diseases, thus requires to look at more than one gene. Significant efforts are currently underway to explain the variability observed in drug responses for complex diseases. This means an increased amount of publications that need to be read prior to choosing where to start. At the end it often occurs that researchers have to choose hundreds of papers to read. These kinds of analyses are called meta-analyses about a specific topic and are very common. To meet this challenge, the project group has taken on the task of collecting and organizing published experimental data into a format suitable for large-scale querying, comparison and computational analysis by converting some of the free text data into controlled vocabulary-based statements. Biomedical researchers today have become increasingly dependent on such computable datasets provided by biological databases for data access, analysis and discovery. Thus text mining plays an important role in bioinformatics downstream analyses. The systematic study of biological effects of protein mutations [1], [2], curation of mutation-related databases and personalized medicine and personalized medicine [3]–[5].
+Text mining has improved over the last decade dramatically, but there are still many challenges to tackle. Nomenclature that is often used, helps in identifying relevant entities in text. For example dbSNP RS numbers [6] can be easily detected by using regular expressions, but they are not the only way of describing mutation mentions. Mentions following the Human Genome Variation Society nomenclature (HGVS [7]) appear increasingly often, but are often not used properly. Frequent author's errors are appearing by the utilisation of more variants of the regular expressions, than defined by the official nomenclature.
+
+## Methods
+
+MutationFinder [8], which is one of the available methods for automatic curation of protein mutations, is focusing on standard mentions that variate from each other in only with minor differences. The method over 700 regular expressions and is one of the current state of the art tools.
+As already stated, text entities, that are text entities (called named entities), are usually recognized. Such systems are for example just extracting mutation mentions from biomedical literature [8], [9]. The next step is to extract relations from the text in order to link mutation mentions with the corresponding genes [10], [11]. And some other systems focus on the association with diseases [12]–[14].
+Anyhow, there are different ways to approach this challenge, but the main and first task that remaining - named entity recognition - is still not perfect. Methods that do use regular expressions, like the already mentioned MutationFinder, are very static and need a lot of effort in order to reach respectable performance (MutationFinder around 90% F-measure on their own corpus [8]). Rule-based methods like VTag [9] are performing well too (around 82% F-measure [9]), but require much work as well.
+
+### State of the Art: tmVar
+
+TmVar [15] does use Conditional Random Fields (CRFs) like VTag does. At the time of writing it represents the state-of-the-art method for extracting protein mutation mentions from biomedical literature. As later explained in detail, our project group reproduced tmVar in our own method for protein mutation extracting (and normalisation) using CRFs in order to have a good seed method to start of with.
+Conditional Random Fields (CRFs) are an undirected graphical models. Of- ten they are referred to Linear-Chain Conditional Random Fields. These can be used for recognising sequences. A CRF consists of 2 different types of probability variables. One represent the labels and are dependent of each other. The other type of probability variable is the data outside of the Markov Model, which is supplied through e.g. a sequence of tokens.
+Feature vectors are defined, that can depend on combinations of labels and properties of tokens. These tokens can be neighbours or itself. The feature vectors are then scored together with each having a weight, that is defined by the user. Through machine learning the best-possible sequence is then evaluated, by modifying these weights. At the end, the feature vectors - which are usually a few thousand to millions - define the model to the data they were trained.
+
+When applying an unknown (unlabeled) sequence, then the sequence with the labels that have the highest score, are used as prediction.
+For further information please refer to tmVar paper [15].
+
+#### tmVar Pipeline
+
+The tmVar pipeline consists of 3 different main steps apart from Import and Output.
+• Pre-processing
+• CRFs
+• Post-processing
+Pre-processing does split the text in sentences and then tokenizes it, so that they are separated by words and when the word is a code, separated by certain features like numbers following some letters [15]. The text is then prepared to be labelled from tmVar into 11 different categories. The feature generation is applied afterwards and supplies the main part of tmVar, the CRFs Machine Learning with CRF++ [16]. The CRFs will be explained later. Post-processing is the last big step of the pipeline and involves many regular expressions. The following figure shows the pipeline in their main steps.
+
+![tmVar Pipeline](http://i.imgur.com/gvih6bY.png)
+> Pipeline overview of tmVar. The system includes three major components: pre-processing (tokenization, splitting, feature generation), mutation iden- tification (CRFs) and post-processing. [15]
+
 One of the [goals](https://github.com/carstenuhlig/thesis-alex-carsten/wiki#goals-of-2-theses-and-this-method) of this project was to determine the significance of natural language mentions, in order to decide if it is worth putting effort into improving prediction performance for such mentions. Other existing methods at the moment such as tmVar, Mutation Finder and SETH, only focus on predicting mutation mentions in standard (or semi-standard) format, which is naturally an easier task. So the motivation behind exploring natural language mention is to provide the community a tool which can handle them nicely should they provide to be significant.
 
 In order to determine the significance of NL mentions we performed several analysis. First is finding the ratio of standard vs NL mentions in abstracts & full texts. Those statistics for different corpora can be found [here.](https://github.com/carstenuhlig/thesis-alex-carsten/wiki/Corpora#corpora)

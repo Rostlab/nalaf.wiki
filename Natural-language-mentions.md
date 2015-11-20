@@ -1,10 +1,10 @@
-# Introduction
+# Introduction to Text Mining
 
 Biomedical research has shifted from single genes and proteins to the study of systems including many genes and proteins on multiple levels. Current trends in pharmacological research are showing explicate increase of multifactor aetiopathology of diseases, thus requires to look at more than one gene. Significant efforts are currently underway to explain the variability observed in drug responses for complex diseases. This means an increased amount of publications that need to be read prior to choosing where to start. At the end it often occurs that researchers have to choose hundreds of papers to read. These kinds of analyses are called meta-analyses about a specific topic and are very common. To meet this challenge, the project group has taken on the task of collecting and organizing published experimental data into a format suitable for large-scale querying, comparison and computational analysis by converting some of the free text data into controlled vocabulary-based statements. Biomedical researchers today have become increasingly dependent on such computable datasets provided by biological databases for data access, analysis and discovery. Thus text mining plays an important role in bioinformatics downstream analyses. The systematic study of biological effects of protein mutations [1], [2], curation of mutation-related databases and personalized medicine and personalized medicine [3]–[5].
 
 Text mining has improved over the last decade dramatically, but there are still many challenges to tackle. Nomenclature that is often used, helps in identifying relevant entities in text. For example dbSNP RS numbers [6] can be easily detected by using regular expressions, but they are not the only way of describing mutation mentions. Mentions following the Human Genome Variation Society nomenclature (HGVS [7]) appear increasingly often, but are often not used properly. Frequent author's errors are appearing by the utilisation of more variants of the regular expressions, than defined by the official nomenclature.
 
-## Methods
+## Methods of Text Mining
 
 MutationFinder [8], which is one of the available methods for automatic curation of protein mutations, is focusing on standard mentions that variate from each other in only with minor differences. The method over 700 regular expressions and is one of the current state of the art tools.
 

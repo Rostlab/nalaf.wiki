@@ -32,7 +32,7 @@ The tmVar pipeline consists of 3 different main steps apart from Import and Outp
 Pre-processing does split the text in sentences and then tokenizes it, so that they are separated by words and when the word is a code, separated by certain features like numbers following some letters [15]. The text is then prepared to be labelled from tmVar into 11 different categories. The feature generation is applied afterwards and supplies the main part of tmVar, the CRFs Machine Learning with CRF++ [16]. The CRFs will be explained later. Post-processing is the last big step of the pipeline and involves many regular expressions. The following figure shows the pipeline in their main steps.
 
 ![tmVar Pipeline](http://i.imgur.com/gvih6bY.png)
-> Pipeline overview of tmVar. The system includes three major components: pre-processing (tokenization, splitting, feature generation), mutation iden- tification (CRFs) and post-processing. [15]
+> Pipeline overview of tmVar. The system includes three major components: pre-processing (tokenization, splitting, feature generation), mutation identification (CRFs) and post-processing. [15]
 
 ### NL Mentions
 

@@ -70,7 +70,38 @@ defined in nala.preprocessing.definers.
 
 #### Natural Language Definitions as Algorithms
 
-To do the automatic analysis we defined an interface nala.preprocessing.definers.NLDefiner to create multiple variants of natural language definers. In the process of developing the Definer I created 3 subclasses, which are shown in Table 2.1.
+To do the automatic analysis we defined an interface nala.preprocessing.definers.NLDefiner to create multiple variants of natural language definers. In the process of developing the Definer I created 3 subclasses, which are shown in Table of subclasses used.
+
+|Sub-class | Type | Full Name | 2-class separation | Meaning | example Method |
+|:----|:----|----|:----|----|----|
+|0 | ST | standard mutation mention | ST | pure nomenclature | MutationFinder [8] |
+|1 | SS | semi-standard mutation mention | NL | mutation mention that contains some NL attributes | tmVar [15] |
+|2 | NL | natural language mutation mention | NL | pure natural language mutation mention | nala Framework |
+> **Table of subclasses used.** ST stands for standard mention, SS for semi-standard and NL for natural language mention. Each of them are specific to protein mutations, but can be modified by simply changing the dictionaries and regular expressions used for classification.
+
+Now I come to the actual algorithm or better to the attributes that were exposed in order to classify the mentions. There are 2 main approaches that I was able to implement.
+
+* **Inclusive** simply defines anything that is a NL mention
+* **Exclusive** defines a ST mention and classifies anything else not recognised as NL mention.
+
+The attributes of the mentions that were exposed to include in the NLDefiners are as follows:
+
+* Length of mention in *characters*
+* Length of mention in *tokens* (that is dependent on the tokenizer used in the pipeline)
+* Various *regular expressions*
+	* Regular expressions from the post processing step of *tmVar* [15]
+	* *Custom* regular expressions defined by me to capture some more in-official coding conventions like `12 A --> C'
+* *Dictionary of NL words* to distinguish between ST mentions and SS mentions.
+
+As explained before there are 2 main approaches. I developed 3 NLDefiners. One of them is the InclusiveNLDefiner, which is able to take the minimum length of characters and the minimum length of tokens as parameters. The 2 other definers are the SimpleExclusiveNLDefiner, with one being a simple version, that does only classify into subclasses ST and NL. The ExclusiveNLDefiner is the final version and able to classify into all 3 subclasses using a dictionary in nala.data.dict_nl_words.json.
+
+The 2 remaining definers TmVarRegexNLDefiner and TmVarNLDefiner were developed in the framework of the group to compare it to tmVar. This was used later for some minor analyses, which are available in this repository.
+
+#### Manual Definitions
+
+The second analysis focused on finding the percentage of mutation mentions in natural language that don’t appear as standard mention. In other words if some mention appears as both NL and standard mention within the same text, then the significance is significantly lower compared to mentions of mutations, that only appear as NL mention and are not translated into a standard mention. In order to do that, we manually inspected the mutation mentions of every article for two annotators from the IDP4 corpus and from the Verspoor corpus as well. This analysis was performed in the framework of the project group.
+
+------
 
 ## Further Analysis
 

@@ -45,6 +45,33 @@ In order to quickly extract some information out of a corpus or some text that i
 
 Another idea is to separate the method into 2 models so we have the possibility to work on a natural language CRF model, that just uses the information which is relevant to natural languages. We thought that the result would be more promising, since the mutation mentions would not be polluted by nomenclatures and coding conventions, that otherwise add unnecessary noise.
 
+#### Measurement Values
+
+The ratio of NL mutation mentions (RatioNL) is defined through the absolute number of NL mutation mentions (NLmentions) divided by all mutation men- tions (ALLmentions) over the whole corpus.
+
+![RatioNL](http://i.imgur.com/jBVg3cr.png)
+
+**The ratio of NL mutation mentions containing abstracts to NL mutation mentions containing full-text documents (RatioAbstractFull)** was more advanced, since I wanted to normalise the NL mutation mentions on the amount of text one person would have to read manually on average to find a NL mutation mention. This would indicate, which part of a document would have more value when annotating and in consequence whether focusing on abstracts or not is suitable for our purpose.
+
+The normalisation is done by simply dividing NLmentions through the ab- solute number of tokens (Tokens) in their respective part meaning that abstract would consist of NLmentions of abstract (NLmentionsAbstract) divided by To- kens of abstract (TokensAbstract).
+
+![NormAbstract](http://i.imgur.com/K58yB5c.png)
+
+And the body of the full-text document would consist of NLmentions of full-text document (NLmentionsFull) divided by Tokens of full-text document (TokensFull).
+
+![NormFull](http://i.imgur.com/3ko1l7T.png)
+
+The ratio of NL mutation mentions between abstract and full-text documents would be:
+
+![RatioAbstractFull](http://i.imgur.com/OiXExcX.png)
+
+The algorithm that was used to calculate is the class SimpleExclusiveDefiner
+defined in nala.preprocessing.definers.
+
+#### Natural Language Definitions as Algorithms
+
+To do the automatic analysis we defined an interface nala.preprocessing.definers.NLDefiner to create multiple variants of natural language definers. In the process of developing the Definer I created 3 subclasses, which are shown in Table 2.1.
+
 ## Further Analysis
 
 One of the [goals](https://github.com/carstenuhlig/thesis-alex-carsten/wiki#goals-of-2-theses-and-this-method) of this project was to determine the significance of natural language mentions, in order to decide if it is worth putting effort into improving prediction performance for such mentions. Other existing methods at the moment such as tmVar, Mutation Finder and SETH, only focus on predicting mutation mentions in standard (or semi-standard) format, which is naturally an easier task. So the motivation behind exploring natural language mention is to provide the community a tool which can handle them nicely should they provide to be significant.

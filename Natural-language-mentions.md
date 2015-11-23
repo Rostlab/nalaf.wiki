@@ -123,6 +123,19 @@ The evaluation of the first analysis was performed on all corpora except the Mut
 
 #### Discussion
 
+As already introduced before, the fraction of NL mentions, varies between different corpora. For instance in corpus from tmVar [15], there are only around 3 % NL mentions, whereas in Verspoor corpus, there are 10 to 30 % NL mentions depending on used NLDefiner. The difference between those 2 corpora is, that tmVar [15] focuses on ST mentions, while Verspoor was instead created to provide core information relevant to genetic variation through their *Variome Annotation Schema* [28]. SETH [27] on the other hand focuses on ST mentions like tmVar. Therefore less than 5 % are NL mentions in this corpus.
+
+With the IDP4 corpus, we serve a corpus, that does provide robust annotations, defined through annotation guidelines [17], that help finding solid annotations without being dissected into multiple parts. For this reason almost 10 % are recognised as NL mentions.
+Supporting this hypothesis, in addition we analysed NL mentions, that would not reoccur as ST mention through manual annotation. This task was carried out by A. Bojchevski annotating the IDP4 [17] and Verspoor [20] corpora. Between 5 and 10 % of all NL mentions were recognised as unique without reoccuring ST mention. So it would make sense, to analyse NL mentions, since they are the only way of recognising a protein mutation.
+
+Notable is the high number of Verspoor [28] NL mentions through manual annotation. We concluded, that if extracting every NL mention, then we would have to include dissected mentions, unclear mentions and such. But this is not feasible for machine learn, at least not now. We need solid mutation mentions, that can be related to a gene or protein using e.g. GNormPlus [18].
+
+In conclusion, NL mentions are significantly prominent to not ignore them.
+
+The question of whether using abstracts or preferably full-text documents could be answered, by checking the ratio of NL mentions between abstracts and full-text documents. This measurement is described in [measurement values](#measurement-values) with results presented in the figure Ratio of NL mentions normalised between abstracts and full-text documents. I concluded, that because the ratio is higher than 1, with namely IDP4 [17] having 5 times more NL mentions in the abstracts and Verspoor [20] containing around 1.8 times more NL mentions in the abstracts, to use abstracts.
+
+This would make our workflow much easier too, since we would not have to find ways to download full-text documents. In consequence extending our dataset with new mentions would be easy enough, to animate people to use our tool.
+
 ------
 
 ## Further Analysis

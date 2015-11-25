@@ -11,6 +11,10 @@ Furthermore, the major focus of this thesis will be on mutation mentions that ar
 
 By the end of the thesis, the main deliverable will be a pipeline for mutation mention recognition and protein normalization grounding for the purpose of faster research finding. We will specially care in creating an easy-to-use, well documented, and extendable tool.
 
+## Deliverables
+
+* [Thesis](https://www.dropbox.com/s/s12p2yk53blsgh5/Bachelor%20Thesis.pdf)
+* [Slides TODO](TODO)
 ## Timeframe
 
 * Actual start: **@March-26th**

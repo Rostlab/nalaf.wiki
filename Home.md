@@ -34,4 +34,4 @@ Editable version of the online diagram can be found [here.](https://www.lucidcha
 ### Theses Documentation
 
 * [[Thesis Carsten]]
-* [[Thesis Aleksander]]
+* [[Thesis Aleksandar]]

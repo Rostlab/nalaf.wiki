@@ -16,4 +16,4 @@ By the end of the thesis, the main deliverable will be a pipeline for mutation m
 * Actual start: **@March-26th**
 * Official start: **@June-15th**
 * Method finished: **@August-15th**
-* Official end: **@Octobre-15th**
+* Official end: **@October-15th**

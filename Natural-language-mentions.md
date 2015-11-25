@@ -178,3 +178,140 @@ Results are saved in: [Results in shuffled file](https://github.com/carstenuhlig
     * by Aleksandar = TODO
   * Automatic Evaluation by using IDP4 corpus ~ 20 %
   * Note: evualation for tmVar and idp4 went for overlapping annotation. could be also in same sentence but not seen.
+
+# Bibliography
+
+[1] J. M. Izarzugaza, M Krallinger, and A Valencia, “Interpretation of the con-
+sequences of mutations in protein kinases: Combined use of bioinformat-
+ics and text mining,” Front Physiol, vol. 3, p. 323, 2012, ISSN : 1664-042X.
+DOI : 10.3389/fphys.2012.00323.
+
+[2] R. Winnenburg, C. Plake, and M. Schroeder, “Improved mutation tagging
+with gene identifiers applied to membrane protein stability prediction.,”
+BMC bioinformatics, vol. 10 Suppl 8, S3, 2009, ISSN : 1471-2105. DOI : 10.
+1186/1471-2105-10-S8-S3.
+
+[3] G Gyimesi, D Borsodi, H Saranko, H Tordai, B Sarkadi, and T Hegedus,
+“Abcmdb: A database for the comparative analysis of protein mutations
+in abc transporters, and a potential framework for a general application,”
+Hum Mutat, vol. 33, no. 11, pp. 1547–1556, 2012, ISSN : 1098-1004. DOI : 10.
+1002/humu.22138.
+
+[4] R. Kuipers, T. van den Bergh, H.-J. Joosten, R. H. Lekanne dit Deprez, M.
+M. Mannens, and P. J. Schaap, “Novel tools for extraction and validation
+of disease-related mutations applied to fabry disease.,” Human mutation,
+vol. 31, no. 9, pp. 1026–32, 2010, ISSN : 1098-1004. DOI : 10.1002/humu.
+21317.
+
+[5] E. Capriotti, N. L. Nehrt, M. G. Kann, and Y. Bromberg, “Bioinformatics
+for personal genome interpretation.,” Briefings in bioinformatics, vol. 13,
+no. 4, pp. 495–512, 2012, ISSN : 1477-4054. DOI : 10.1093/bib/bbr070.
+
+[6] W. Yu, R. R. Ned, A. Wulf, T. Liu, M. J. Khoury, and M. Gwinn, “The need
+for genetic variant naming standards in published abstracts of human ge-
+netic association studies.,” BMC research notes, vol. 2, p. 56, 2009, ISSN :
+1756-0500. DOI : 10.1186/1756-0500-2-56.
+
+[7] P. E. M. Taschner and J. T. den Dunnen, “Describing structural changes by
+extending hgvs sequence variation nomenclature.,” Human mutation, vol.
+32, no. 5, pp. 507–11, May 2011, ISSN : 1098-1004. DOI : 10.1002/humu.
+21427.
+
+[8] J. G. Caporaso, W. A. Baumgartner, D. A. Randolph, K. B. Cohen, and
+L. Hunter, “Mutationfinder: A high-performance system for extracting
+point mutation mentions from text.,” Bioinformatics (Oxford, England),
+vol. 23, no. 14, pp. 1862–5, 2007, ISSN : 1367-4811. DOI : 10 . 1093 /
+bioinformatics/btm235.
+
+[9] R. T. McDonald, R. S. Winters, M. Mandel, Y. Jin, P. S. White, and F.
+Pereira, “An entity tagger for recognizing acquired genomic variations
+in cancer literature,” Bioinformatics, vol. 20, no. 17, pp. 3249–3251, 2004,
+ISSN : 1367-4803. DOI : 10.1093/bioinformatics/bth350.
+
+[10] F. Horn, A. Lau, and F. Cohen, “Automated extraction of mutation data
+from the literature: Application of mutext to g protein-coupled receptors
+and nuclear hormone receptors,” Bioinformatics, vol. 20, no. 4, pp. 557–568,
+2004, ISSN : 1367-4803. DOI : 10.1093/bioinformatics/btg449.
+
+[11] D. Rebholz-Schuhmann, S. Marcel, S. Albert, R. Tolle, G. Casari, and
+H. Kirsch, “Automatic extraction of mutations from medline and cross-
+validation with omim.,” Nucleic acids research, vol. 32, no. 1, pp. 135–142,
+2004, ISSN : 1362-4962. DOI : 10.1093/nar/gkh162.
+
+[12] E.Doughty,A.Kertesz-Farkas,O.Bodenreider,G.Thompson,A.Adadey,
+T. Peterson, and M. G. Kann, “Toward an automatic method for extracting
+cancer- and other disease-related point mutations from the biomedical lit-
+erature.,” Bioinformatics (Oxford, England), vol. 27, no. 3, pp. 408–15, 2011,
+ISSN : 1367-4811. DOI : 10.1093/bioinformatics/btq667.
+
+[13] L. I. Furlong, H. Dach, M. Hofmann-Apitius, and F. Sanz, “Osirisv1.2:
+A named entity recognition system for sequence variants of genes in
+biomedical literature.,” BMC bioinformatics, vol. 9, p. 84, 2008, ISSN : 1471-
+2105. DOI : 10.1186/1471-2105-9-84.
+
+[14] S. Yeniterzi and U. Sezerman, “Enzyminer: Automatic identification of
+protein level mutations and their impact on target enzymes from pubmed
+abstracts.,” BMC Bioinformatics, vol. 10 Suppl 8, S2, 2009, ISSN : 1471-2105.
+DOI : 10.1186/1471-2105-10-S8-S2.
+
+[15] C.-H. Wei, B. R. Harris, H.-Y. Kao, and Z. Lu, “Tmvar: A text mining ap-
+proach for extracting sequence variants in biomedical literature,” Bioin-
+formatics, vol. 29, no. 11, pp. 1433–1439, 2013.
+
+[16] T Kudo, Crf++: Yet another crf toolkit, 2005.
+
+[17] J.-M. Cejuela, A. Bojchevski, R. Bekmukhametov, S. Karn, and S. Mah-
+muti, Idp4 corpus, 2015.
+
+[18] C.-H. Wei, H.-Y. Kao, and Z. Lu, “Gnormplus: An integrative approach
+for tagging genes, gene families, and protein domains,” BioMed Research
+International, vol. 2015, 2015.
+
+[19] J. M. Cejuela, P. Mcquilton, L. Ponting, S. J. Marygold, K. Matthews, M.
+Werner-washburne, R. Cripps, K. Broll, G. Santos, D. Emmert, L. S. Gra-
+mates, K. Falls, B Beverley, S. Russo, A. Schroeder, S. E. S. Pierre, P. Zhou,
+M. Zytkovicz, B. Adryan, H. Attrill, M. Costa, S. Marygold, G. Millburn,
+R. Stefancsik, S. Tweedie, J. Goodman, G. Grumbling, J. Thurmond, and
+H. Platero, “Tagtog : Interactive human and machine annotation of gene
+mentions in plos full-text articles,” Proceedings of the Fourth BioCreative
+Challenge Evaluation Workshop vol. 1, pp. 260–269, 2013.
+
+[20] K. Verspoor, K. B. Cohen, A. Lanfranchi, C. Warner, H. L. Johnson, C.
+Roeder, J. D. Choi, C. Funk, Y. Malenkiy, M. Eckert, N. Xue, W. a. Baum-
+gartner, M. Bada, M. Palmer, and L. E. Hunter, “A corpus of full-text jour-
+nal articles is a robust evaluation tool for revealing differences in perfor-
+mance of biomedical natural language processing tools,” BMC Bioinfor-
+matics, vol. 13, no. 1, p. 207, Jan. 2012, ISSN : 1471-2105. DOI : 10.1186/
+1471-2105-13-207.
+
+[21] C. D. Manning, M. Surdeanu, J. Bauer, J. Finkel, S. J. Bethard, and D. Mc-
+Closky, “The stanford corenlp natural language processing toolkit,” Pro-
+ceedings of 52nd Annual Meeting of the ACL: System Demonstrations, pp. 55–
+60, 2014.
+
+[22] D. Maglott, J. Ostell, K. D. Pruitt, and T. Tatusova, “Entrez gene: Gene-
+centered information at ncbi.,” Nucleic acids research, vol. 33, no. Database
+issue,pp.D54–8,Jan.2005, ISSN :1362-4962. DOI :10.1093/nar/gki031.
+
+[23] Uniprot, “Uniprot: A hub for protein information,” Nucleic Acids Research,
+vol. 43, no. Database issue, pp. D204–12, Oct. 2014, ISSN : 0305-1048. DOI :
+10.1093/nar/gku989.
+
+[24] S.Bird,“Nltk,”inProceedingsoftheCOLING/ACLonInteractivepresentation
+sessions -, Morristown, NJ, USA: Association for Computational Linguis-
+tics, Jul. 2006, pp. 69–72. DOI : 10.3115/1225403.1225421.
+
+[25] J. J. Webster and C. Kit, “Tokenization as the initial phase in nlp,” in Proc.
+of COLING-92, 1992, pp. 1106–1110. DOI : 10.3115/992424.992434.
+
+[26] C.-H. Wei, H.-Y. Kao, and Z. Lu, “Pubtator: A web-based text mining tool
+for assisting biocuration,” Nucleic Acids Research, vol. 41, 2013. DOI : 10.
+1093/nar/gkt441.
+
+[27] P. Thomas, T. Rocktäschel, Y. Mayer, and U. Leser, Seth: Snp extraction tool
+for human variations, 2014.
+
+[28] K. Verspoor, A. Jimeno Yepes, L. Cavedon, T. McIntosh, A. Herten-Crabb,
+Z. Thomas, and J.-P. Plazzer, “Annotating the biomedical literature for
+the human variome,” Database, vol. 2013, bat019–bat019, Apr. 2013, ISSN :
+1758-0463. DOI : 10.1093/database/bat019.

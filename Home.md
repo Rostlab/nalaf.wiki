@@ -9,9 +9,6 @@ You can have a quick peek on why Nala was created in the first place. --> 2 thes
 View the pipeline visualization externally in a bigger resolution [here.](https://www.lucidchart.com/publicSegments/view/558052b8-fcf0-4e3b-a6b4-05990a008f2c/image.png)
 Editable version of the online diagram can be found [here.](https://www.lucidchart.com/invitations/accept/9236d544-8b56-46c4-9f99-62fdf18e838a) (requires to log in/create an account to Lucidchart).
 
-#### Theses:
-[Carsten's Thesis](https://www.dropbox.com/s/s12p2yk53blsgh5/Bachelor%20Thesis.pdf)
-
 ## Goals of 2 theses and this method:
 
 1. Study significance of NL mentions in mutation mention recognition
@@ -33,3 +30,8 @@ Editable version of the online diagram can be found [here.](https://www.lucidcha
 4. Paper
   * Full draft (1 or 2 papers?) by end of August submittable to Burkhard Rost
   * Submit by September-October
+
+### Theses Documentation
+
+* [[Thesis Carsten]]
+* [[Thesis Aleksander]]

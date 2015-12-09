@@ -1,17 +1,12 @@
 ## Commit Messages
 Scheme:
 
-> `[#NR] short descriptive imperative message`
+> `(#NR) (?major|minor) (?FIX) write short descriptive imperative message`
 
- - optional: Importance of Commit: `major` for big commit and `minor` for small
-  - nothing for normal sized commit
-  - `major`for big commit
-  - `minor`for small commit
- - **Issuenr** as `#NR`
- - optional: `FIXED` if issue is fixed
- - **Description** in short message
-   - if needed (e.g. major commit) description of sub-tasks in description
-   - **imperative** for a shorter style
+* `#NR`: Issue Number
+* `(?major|minor)`: optional, importance of commit
+* `FIX`: optional, if the commit fixes the issue
+* `body description`: optional, describe sub-tasks in imperative voice
 
 ## Branches
 Use **git-flow** with master, developer and feature branches.
